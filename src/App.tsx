@@ -744,14 +744,13 @@ export default function App() {
   return (
     <main className="site-shell">
       <div className="ticker" aria-label="Destaques da edição"><div className="ticker-track">
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
-        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>FEITO PARA FÃS</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
+        <span>★ POD LOBERS APRESENTA</span><b>✿</b><span>EDIÇÃO ESPECIAL</span><b>★</b><span>JÃO: MEMÓRIAS PÓSTUMAS</span><b>✿</b><span>RETROSPECTIVA 2026</span><b>★</b>
       </div></div>
     
       <section className="intro" id="top">
