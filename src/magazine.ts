@@ -1,10 +1,4 @@
-/**
- * PODRETRÔ — CONFIGURAÇÃO DA REVISTA
- *
- * Coloque as artes em public/magazine e configure cada página abaixo.
- * Todas as páginas podem ser ampliadas automaticamente ao clicar nelas.
- * Para transformar uma página em atividade, adicione `interaction`.
- */
+
 
 export type Hotspot = {
   x: number;
@@ -19,7 +13,7 @@ export type Hotspot = {
 export type QuizChoice = {
   id: string;
   label: string;
-  /** Pontos atribuídos a cada resultado. Ex.: { lobos: 2, pirata: 1 } */
+ 
   points: Record<string, number>;
 };
 
@@ -47,7 +41,7 @@ export type QuizArtworkOutcome = {
   image: string;
 };
 
-/** Quiz com hotspots invisíveis posicionados sobre as alternativas já impressas na arte. */
+
 export type QuizArtworkInteraction = {
   type: "quiz-artwork";
   title: string;
@@ -57,9 +51,9 @@ export type QuizArtworkInteraction = {
 
 export type CrosswordEntry = {
   clue: string;
-  /** O gabarito é opcional para permitir cadastrar primeiro a arte e as casas. */
+ 
   answer?: string;
-  /** Quantidade de casas, usada quando o gabarito ainda não foi cadastrado. */
+
   length?: number;
   number?: number;
   row: number;
@@ -92,35 +86,6 @@ export type MagazinePage = {
 export const magazineTitle = "Memórias Póstumas";
 export const editionLabel = "Edição especial • Pod Lobers";
 
-/**
- * EXEMPLOS DE CONFIGURAÇÃO (copie para a página desejada):
- *
- * Quiz:
- * interaction: {
- *   type: "quiz",
- *   title: "Qual álbum do Jão é você?",
- *   questions: [{ id: "q1", prompt: "Como seria seu rolê perfeito?", choices: [
- *     { id: "a", label: "Uma aventura improvisada", points: { lobos: 2 } },
- *     { id: "b", label: "Uma noite tranquila", points: { super: 2 } }
- *   ] }],
- *   outcomes: {
- *     lobos: { title: "Lobos", description: "Você gosta de intensidade e descobertas." },
- *     super: { title: "SUPER", description: "Você encontra beleza nos detalhes." }
- *   }
- * }
- *
- * Palavras cruzadas:
- * interaction: {
- *   type: "crossword", title: "Palavras cruzadas", rows: 8, cols: 8,
- *   entries: [
- *     { clue: "Uma pista", answer: "JÃO", row: 0, col: 0, direction: "across" },
- *     { clue: "Outra pista", answer: "LOBO", row: 0, col: 0, direction: "down" }
- *   ]
- * }
- *
- * As coordenadas começam em zero. Use respostas sem acentos na grade
- * (ex.: CORACAO), para facilitar a digitação e a conferência.
- */
 export const pages: MagazinePage[] = [
   { id: "capa", src: "magazine/capa.webp", alt: "Capa da edição PodRetrô", title: "Capa" },
   { id: "01", src: "magazine/pagina-01.webp", alt: "Página 1 da revista", title: "Jão está de Volta!" },

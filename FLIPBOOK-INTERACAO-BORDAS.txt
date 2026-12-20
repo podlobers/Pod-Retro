@@ -1,9 +1,0 @@
-PODRETRÔ — NAVEGAÇÃO SOMENTE POR BOTÕES
-
-A virada 3D das páginas agora é acionada somente pelos botões de navegação externos.
-Clique em qualquer ponto da página para abrir a visualização ampliada.
-Arrasto, swipe, clique de virada e animação de hover do OpenPageFlip estão desativados.
-As setas do teclado também não viram mais as páginas.
-
-Os botões laterais e os controles de navegação continuam usando flipNext() e flipPrev(),
-preservando a animação 3D.
