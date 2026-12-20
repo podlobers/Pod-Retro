@@ -88,18 +88,18 @@ export const editionLabel = "Edição especial • Pod Lobers";
 
 export const pages: MagazinePage[] = [
   { id: "capa", src: "magazine/capa.webp", alt: "Capa da edição PodRetrô", title: "Capa" },
-  { id: "01", src: "magazine/pagina-01.webp", alt: "Página 1 da revista", title: "Jão está de Volta!" },
-  { id: "02", src: "magazine/pagina-02.webp", alt: "Página 2 da revista", title: "O Quinto Álbum de Estúdio" },
-  { id: "03", src: "magazine/pagina-03.webp", alt: "Página 3 da revista", title: "Videoclipes da Era" },
+  { id: "01", src: "magazine/pagina1.webp", alt: "Página 1 da revista", title: "Jão está de Volta!" },
+  { id: "02", src: "magazine/pagina2.webp", alt: "Página 2 da revista", title: "O Quinto Álbum de Estúdio" },
+  { id: "03", src: "magazine/pagina3.webp", alt: "Página 3 da revista", title: "Videoclipes da Era" },
    
-  { id: "04", src: "magazine/pagina-04.webp", alt: "Página 4 da revista", title: "Uma música, Um livro" },
-  { id: "05", src: "magazine/pagina-05.webp", alt: "Página 5 da revista", title: "Requisitado!" },
-  { id: "06", src: "magazine/pagina-06.webp", alt: "Página 6 da revista", title: "Apresentações" },
-  { id: "07", src: "magazine/pagina-07.webp", alt: "Página 7 da revista", title: "A Turnê" },
-  { id: "08", src: "magazine/pagina-08.webp", alt: "Página 8 da revista", title: "JãoBoxd" },
-  { id: "09", src: "magazine/pagina-09.webp", alt: "Página 9 da revista", title: "Jão na Cena Política" },
-  { id: "10", src: "magazine/pagina-10.webp", alt: "Página 10 da revista", title: "Homem do Ano" },
-  { id: "11", src: "magazine/pagina-11.webp", alt: "Página 11 da revista", title: "Pejão!" },
+  { id: "04", src: "magazine/pagina4.webp", alt: "Página 4 da revista", title: "Uma música, Um livro" },
+  { id: "05", src: "magazine/pagina5.webp", alt: "Página 5 da revista", title: "Requisitado!" },
+  { id: "06", src: "magazine/pagina6.webp", alt: "Página 6 da revista", title: "Apresentações" },
+  { id: "07", src: "magazine/pagina7.webp", alt: "Página 7 da revista", title: "Homem do Ano" },
+  { id: "08", src: "magazine/pagina8.webp", alt: "Página 8 da revista", title: "JãoBoxd" },
+  { id: "09", src: "magazine/pagina9.webp", alt: "Página 9 da revista", title: "A Turnê" },
+  { id: "10", src: "magazine/pagina10.webp", alt: "Página 10 da revista", title: "As Convidadas" },
+  { id: "11", src: "magazine/pagina11.webp", alt: "Página 11 da revista", title: "Jão na Política" },
   {
     id: "quiz-album-jao",
     src: "magazine/quiz-album-jao.webp",
@@ -180,8 +180,8 @@ export const pages: MagazinePage[] = [
       }
     }
   },
-  { id: "12", src: "magazine/pagina-12.webp", alt: "Página 12 da revista", title: "O Documentário" },
-  { id: "13", src: "magazine/pagina-13.webp", alt: "Página 13 da revista", title: "Tchau, 2026" },
+  { id: "12", src: "magazine/pagina12.webp", alt: "Página 12 da revista", title: "Pejão!" },
+  { id: "13", src: "magazine/pagina13.webp", alt: "Página 13 da revista", title: "O Documentário" },
   {
     id: "palavras-cruzadas",
     src: "magazine/palavras-cruzadas-postumo.webp",
@@ -216,5 +216,5 @@ export const pages: MagazinePage[] = [
   },
   
  
-  { id: "contracapa", src: "magazine/contracapa.webp", alt: "Contracapa da edição PodRetrô", title: "Contracapa" }
+  { id: "14", src: "magazine/pagina14.webp", alt: "Página 14 da revista", title: "Tchau, 2026!" }
 ];
