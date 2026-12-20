@@ -311,9 +311,7 @@ function getCrosswordProgress(activity: CrosswordInteraction, values: Record<str
 
 type CrosswordClueStrikeLine = { left: string; top: string; width: string };
 
-// Cada pista é dividida em linhas individuais. As coordenadas são relativas
-// à arte original (1414 × 2000), para que o risco acompanhe cada linha do texto
-// mesmo quando a dica ocupa duas ou três linhas.
+
 const crosswordClueStrikePositions: Record<number, CrosswordClueStrikeLine[]> = {
   1: [
     { left: "9.123%", top: "32.400%", width: "22.560%" },
@@ -898,7 +896,7 @@ export default function App() {
         <button className="page-count" onClick={() => setShowIndex(true)} aria-label="Abrir índice"><span>✿</span> {pageLabel} <span>✿</span></button>
         <button className="control-button next-control" onClick={next} disabled={isBackCover}>PRÓXIMA <span>→</span></button>
       </nav>
-      <div className="bottom-doodle" aria-hidden="true"><span>★</span><span>✿</span><span>♥</span><span>✦</span><span>✿</span><span>★</span></div>
+      <div className="bottom-doodle" aria-hidden="true"><span>★</span><span>✿</span><span>✦</span><span>✿</span><span>★</span><span>★</span><span>✿</span><span>✦</span><span>✿</span><span>★</span></div>
       <footer className="footer"><span>© POD LOBERS</span><span>PODRETRÔ</span><span>SITE FEITO POR TSAULO ✦</span></footer>
 
       {showIndex && <div className="modal-backdrop" role="presentation" onClick={() => setShowIndex(false)}><section className="index-modal" role="dialog" aria-modal="true" aria-labelledby="index-title" onClick={(e) => e.stopPropagation()}>

@@ -134,7 +134,13 @@ button:focus-visible, a:focus-visible { outline: 3px dashed var(--purple); outli
   .intro-sticker { font-size: 32px; }
   .sticker-left { left: 0; top: 40%; }
   .sticker-right { right: 1%; top: 7%; }
-  .reader-heading { margin-bottom: 9px; }
+  .reader-heading{
+    max-width: 1040px;
+    min-height: 34px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 9px;
+  }
   .reader-label { font-size: 7px; padding: 5px 6px; }
   .reader-sparkle { font-size: 14px; letter-spacing: 2px; }
   .reader { gap: 7px; }
@@ -177,6 +183,14 @@ button:focus-visible, a:focus-visible { outline: 3px dashed var(--purple); outli
     margin-right: auto;
   }
 
+  .reader-heading{
+    max-width: 1040px;
+    min-height: 34px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+
   .topbar,
   .footer {
     max-width: 1240px;
@@ -190,13 +204,6 @@ button:focus-visible, a:focus-visible { outline: 3px dashed var(--purple); outli
 
   .intro h1 {
     line-height: .88;
-  }
-
-  .reader-heading {
-    max-width: 1040px;
-    min-height: 34px;
-    justify-content: center;
-    margin-bottom: 14px;
   }
 
   .reader-label {
