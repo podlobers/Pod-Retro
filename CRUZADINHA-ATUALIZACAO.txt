@@ -1,0 +1,20 @@
+PODRETRO — ATUALIZAÇÃO DA CRUZADINHA
+
+O que foi atualizado:
+- As letras preenchidas são compartilhadas entre a visualização ampliada e a página no leitor.
+- O progresso é salvo no localStorage do navegador e continua após fechar a ampliação ou atualizar a página.
+- A página no leitor normal mostra as letras digitadas, as casas de palavras corretas destacadas em verde e o contador de respostas corretas.
+- Na ampliação, as casas das palavras corretas também recebem destaque e o contador permanece visível.
+- As pistas correspondentes recebem um risco rosa quando a resposta inteira está correta.
+- O gabarito da pista 7 foi ajustado para ISABEL (6 letras), em conformidade com a pista e o tamanho definido.
+
+Para aplicar:
+1. Extraia o ZIP.
+2. Copie os arquivos do projeto para substituir a versão anterior ou compare os arquivos src/App.tsx, src/magazine.ts e src/styles.css.
+3. Execute: npm install
+4. Execute: npm run dev
+
+As respostas salvas antes desta atualização permanecem no navegador. Se quiser começar novamente, use LIMPAR RESPOSTAS na cruzadinha ampliada.
+- Ao focar ou clicar em uma casa preenchida, a letra existente fica selecionada para ser substituída diretamente.
+- A digitação pelo teclado intercepta letras e números antes do limite de um caractere, evitando que uma casa compartilhada fique bloqueada pelo valor anterior.
+- Os riscos das pistas foram divididos por linha e ajustados às coordenadas da arte original; pistas com duas ou três linhas recebem um risco para cada linha.

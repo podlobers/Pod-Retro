@@ -1,0 +1,89 @@
+PODRETRÔ — COMO ADICIONAR E CONFIGURAR AS PÁGINAS
+
+1. Coloque as artes finais em public/magazine/.
+2. Os nomes de exemplo configurados em src/magazine.ts são:
+   - capa.webp
+   - pagina-02.webp
+   - pagina-03.webp
+   - pagina-04.webp
+   - pagina-05.webp
+   - contracapa.webp
+3. Altere a propriedade src no array pages se os arquivos tiverem outros nomes.
+4. Mantenha a ordem desejada no array pages.
+
+AMPLIAR PÁGINAS
+Todas as páginas já podem ser clicadas. A visualização ampliada oferece controles de zoom.
+
+CRIAR UM QUIZ COM RESULTADO AUTOMÁTICO
+Em src/magazine.ts, adicione `interaction` ao objeto da página desejada:
+
+interaction: {
+  type: "quiz",
+  title: "Qual álbum do Jão é você?",
+  description: "Responda e descubra seu resultado!",
+  questions: [
+    { id: "q1", prompt: "Como seria seu rolê perfeito?", choices: [
+      { id: "a", label: "Uma aventura improvisada", points: { lobos: 2 } },
+      { id: "b", label: "Uma noite tranquila", points: { super: 2 } }
+    ] }
+  ],
+  outcomes: {
+    lobos: { title: "Lobos", description: "Você gosta de intensidade e descobertas." },
+    super: { title: "SUPER", description: "Você encontra beleza nos detalhes." }
+  }
+}
+
+Cada resposta soma pontos. O resultado com maior pontuação aparece automaticamente quando todas as perguntas forem respondidas. Para empates, vence o primeiro resultado na ordem de pontuação calculada.
+
+CRIAR PALAVRAS CRUZADAS
+Adicione `interaction` ao objeto da página desejada:
+
+interaction: {
+  type: "crossword",
+  title: "Palavras cruzadas",
+  description: "Complete as respostas usando as pistas.",
+  rows: 8,
+  cols: 8,
+  entries: [
+    { clue: "Uma pista", answer: "JAO", row: 0, col: 0, direction: "across" },
+    { clue: "Outra pista", answer: "LOBO", row: 0, col: 0, direction: "down" }
+  ]
+}
+
+As coordenadas começam em zero. `direction` pode ser "across" (horizontal) ou "down" (vertical). Use respostas sem acentos na grade (ex.: CORACAO). As letras são conferidas automaticamente; a mensagem de conclusão aparece quando todas estiverem corretas.
+
+ÁREAS CLICÁVEIS EXTRAS
+A propriedade hotspots continua disponível para criar áreas clicáveis sobre a arte. As coordenadas x, y, width e height são porcentagens da página.
+
+EXECUTAR
+   npm install
+   npm run dev
+
+GERAR VERSÃO DE PRODUÇÃO
+   npm run build
+
+Não é necessário backend: as interações são executadas no próprio navegador.
+
+PALAVRAS CRUZADAS PÓSTUMO — ARTE INTERATIVA
+A arte de referência foi adicionada em:
+   public/magazine/palavras-cruzadas-postumo.webp
+
+A página já está cadastrada em src/magazine.ts. Ao clicar na página no leitor,
+a arte é ampliada e campos transparentes ficam alinhados às casas brancas da
+grade original. As pistas, o título, a numeração, as cores e a composição são
+mantidos da própria imagem; não são redesenhados pelo React.
+
+Durante o jogo:
+- Clique em uma casa branca para digitar uma letra.
+- Use as setas do teclado para navegar entre as casas.
+- Use LINHAS ou COLUNAS para escolher a direção do preenchimento automático.
+- O progresso é salvo no armazenamento local do navegador.
+
+GABARITO / CONFERÊNCIA AUTOMÁTICA
+As pistas e os comprimentos foram cadastrados, mas o gabarito não foi presumido.
+Para ativar a mensagem de conclusão automática, adicione `answer` em cada uma
+das 16 entradas de `src/magazine.ts`, usando a resposta sem espaços ou acentos.
+Exemplo: { number: 3, clue: "...", answer: "CURIOSO", row: 0, col: 18,
+ direction: "down", length: 7 }
+A mensagem de conclusão só aparece quando todos os gabaritos estiverem
+cadastrados e todas as letras preenchidas coincidirem com as respostas.
