@@ -122,22 +122,22 @@ export const editionLabel = "Edição especial • Pod Lobers";
  * (ex.: CORACAO), para facilitar a digitação e a conferência.
  */
 export const pages: MagazinePage[] = [
-  { id: "capa", src: "/magazine/capa.webp", alt: "Capa da edição PodRetrô", title: "Capa" },
-  { id: "01", src: "/magazine/pagina-01.webp", alt: "Página 1 da revista", title: "Jão está de Volta!" },
-  { id: "02", src: "/magazine/pagina-02.webp", alt: "Página 2 da revista", title: "O Quinto Álbum de Estúdio" },
-  { id: "03", src: "/magazine/pagina-03.webp", alt: "Página 3 da revista", title: "Videoclipes da Era" },
+  { id: "capa", src: "magazine/capa.webp", alt: "Capa da edição PodRetrô", title: "Capa" },
+  { id: "01", src: "magazine/pagina-01.webp", alt: "Página 1 da revista", title: "Jão está de Volta!" },
+  { id: "02", src: "magazine/pagina-02.webp", alt: "Página 2 da revista", title: "O Quinto Álbum de Estúdio" },
+  { id: "03", src: "magazine/pagina-03.webp", alt: "Página 3 da revista", title: "Videoclipes da Era" },
    
-  { id: "04", src: "/magazine/pagina-04.webp", alt: "Página 4 da revista", title: "Uma música, Um livro" },
-  { id: "05", src: "/magazine/pagina-05.webp", alt: "Página 5 da revista", title: "Requisitado!" },
-  { id: "06", src: "/magazine/pagina-06.webp", alt: "Página 6 da revista", title: "Apresentações" },
-  { id: "07", src: "/magazine/pagina-07.webp", alt: "Página 7 da revista", title: "A Turnê" },
-  { id: "08", src: "/magazine/pagina-08.webp", alt: "Página 8 da revista", title: "JãoBoxd" },
-  { id: "09", src: "/magazine/pagina-09.webp", alt: "Página 9 da revista", title: "Jão na Cena Política" },
-  { id: "10", src: "/magazine/pagina-10.webp", alt: "Página 10 da revista", title: "Homem do Ano" },
-  { id: "11", src: "/magazine/pagina-11.webp", alt: "Página 11 da revista", title: "Pejão!" },
+  { id: "04", src: "magazine/pagina-04.webp", alt: "Página 4 da revista", title: "Uma música, Um livro" },
+  { id: "05", src: "magazine/pagina-05.webp", alt: "Página 5 da revista", title: "Requisitado!" },
+  { id: "06", src: "magazine/pagina-06.webp", alt: "Página 6 da revista", title: "Apresentações" },
+  { id: "07", src: "magazine/pagina-07.webp", alt: "Página 7 da revista", title: "A Turnê" },
+  { id: "08", src: "magazine/pagina-08.webp", alt: "Página 8 da revista", title: "JãoBoxd" },
+  { id: "09", src: "magazine/pagina-09.webp", alt: "Página 9 da revista", title: "Jão na Cena Política" },
+  { id: "10", src: "magazine/pagina-10.webp", alt: "Página 10 da revista", title: "Homem do Ano" },
+  { id: "11", src: "magazine/pagina-11.webp", alt: "Página 11 da revista", title: "Pejão!" },
   {
     id: "quiz-album-jao",
-    src: "/magazine/quiz-album-jao.webp",
+    src: "magazine/quiz-album-jao.webp",
     alt: "Quiz ilustrado: qual álbum do Jão combina com você?",
     title: "Qual álbum do Jão você é?",
     interaction: {
@@ -206,20 +206,20 @@ export const pages: MagazinePage[] = [
         }
       ],
       outcomes: {
-        A: { title: "Lobos", image: "/quiz-results/lobos.webp" },
-        B: { title: "Anti-Herói", image: "/quiz-results/anti.webp" },
-        C: { title: "Pirata", image: "/quiz-results/pirata.webp" },
-        D: { title: "Super", image: "/quiz-results/super.webp" },
-        E: { title: "Supernova", image: "/quiz-results/supernova.webp" },
-        F: { title: "Memórias Póstumas", image: "/quiz-results/memorias.webp" }
+        A: { title: "Lobos", image: "quiz-results/lobos.webp" },
+        B: { title: "Anti-Herói", image: "quiz-results/anti.webp" },
+        C: { title: "Pirata", image: "quiz-results/pirata.webp" },
+        D: { title: "Super", image: "quiz-results/super.webp" },
+        E: { title: "Supernova", image: "quiz-results/supernova.webp" },
+        F: { title: "Memórias Póstumas", image: "quiz-results/memorias.webp" }
       }
     }
   },
-  { id: "12", src: "/magazine/pagina-12.webp", alt: "Página 12 da revista", title: "O Documentário" },
-  { id: "13", src: "/magazine/pagina-13.webp", alt: "Página 13 da revista", title: "Tchau, 2026" },
+  { id: "12", src: "magazine/pagina-12.webp", alt: "Página 12 da revista", title: "O Documentário" },
+  { id: "13", src: "magazine/pagina-13.webp", alt: "Página 13 da revista", title: "Tchau, 2026" },
   {
     id: "palavras-cruzadas",
-    src: "/magazine/palavras-cruzadas-postumo.webp",
+    src: "magazine/palavras-cruzadas-postumo.webp",
     alt: "Página de palavras cruzadas Póstumo, com fundo creme, flores e grade verde",
     title: "Palavras cruzadas Póstumo",
     interaction: {
@@ -251,5 +251,5 @@ export const pages: MagazinePage[] = [
   },
   
  
-  { id: "contracapa", src: "/magazine/contracapa.webp", alt: "Contracapa da edição PodRetrô", title: "Contracapa" }
+  { id: "contracapa", src: "magazine/contracapa.webp", alt: "Contracapa da edição PodRetrô", title: "Contracapa" }
 ];
