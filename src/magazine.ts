@@ -182,6 +182,10 @@ export const pages: MagazinePage[] = [
   },
   { id: "12", src: "magazine/pagina12.webp", alt: "Página 12 da revista", title: "Pejão!" },
   { id: "13", src: "magazine/pagina13.webp", alt: "Página 13 da revista", title: "O Documentário" },
+  
+  
+ 
+  { id: "14", src: "magazine/pagina14.webp", alt: "Página 14 da revista", title: "Tchau, 2026!" },
   {
     id: "palavras-cruzadas",
     src: "magazine/palavras-cruzadas-postumo.webp",
@@ -214,7 +218,5 @@ export const pages: MagazinePage[] = [
       ]
     }
   },
-  
- 
-  { id: "14", src: "magazine/pagina14.webp", alt: "Página 14 da revista", title: "Tchau, 2026!" }
+  { id: "contracapa", src: "magazine/contracapa.webp", alt: "Contracapa da revista", title: "Contracapa" }
 ];
