@@ -759,15 +759,14 @@ export default function App() {
         <p className="eyebrow"><span>✦</span> POD LOBERS APRESENTA <span>✦</span></p>
         <h1> <span className="brand-pod">Pod</span><span className="brand-retro">Retrô</span><span className="title-bang">!</span></h1>
         <div className="intro-caption"><span>✧</span> ESPECIAL JÃO • MEMÓRIAS PÓSTUMAS <span>✧</span></div>
+        
       </section>
-      <div className="reader-heading"><span className="reader-label"><button className="index-button" onClick={() => setShowIndex(true)}>ÍNDICE <span>☰</span></button></span><span className="reader-sparkle">✦ ✿ ✦</span></div>
+      <div className="reader-heading"><span className="reader-label"><button className="index-button" onClick={() => setShowIndex(true)}>ÍNDICE <span>☰</span></button></span></div>
       <section
         className={`reader ${isMobile ? "reader-mobile" : "reader-desktop"}`}
         aria-label="Leitor da revista"
         onPointerDownCapture={(event) => {
-          // Impede que o OpenPageFlip receba o início de qualquer gesto
-          // feito sobre uma página. Assim, ele não pode virar a folha por
-          // clique ou arrasto; a virada fica reservada aos botões externos.
+         
           if ((event.target as HTMLElement).closest(".podretro-flipbook")) {
             event.stopPropagation();
             event.nativeEvent.stopImmediatePropagation();
